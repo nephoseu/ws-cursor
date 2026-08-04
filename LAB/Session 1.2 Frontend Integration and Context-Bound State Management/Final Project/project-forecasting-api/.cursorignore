@@ -1,0 +1,16 @@
+# Secrets & credentials
+# Never let any AI feature (Ask, Agent, Plan, Debug) read or edit these,
+# even to "just look at the structure." This is a hard exclusion.
+
+.env
+.env.*
+!.env.example
+
+# Common secret file patterns — this sample repo doesn't have any of
+# these yet, but add the patterns now, as a habit, before they're needed.
+**/secrets/**
+**/keys/**
+*.pem
+*.key
+secrets.json
+credentials.json

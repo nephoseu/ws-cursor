@@ -1,0 +1,22 @@
+# Indexing / search exclusions only
+# Nothing here is secret. These are just large, generated, or irrelevant
+# folders that shouldn't be indexed or searched — it slows Cursor down
+# and clutters results with noise instead of your actual source code.
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Test coverage reports
+coverage/
+
+# Logs
+*.log
+
+# OS / editor artifacts
+.DS_Store
+.vscode/
+.idea/

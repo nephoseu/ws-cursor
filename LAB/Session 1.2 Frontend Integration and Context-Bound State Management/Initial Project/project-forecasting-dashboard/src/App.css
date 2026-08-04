@@ -1,0 +1,31 @@
+.starter {
+  max-width: 640px;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+  text-align: left;
+}
+
+.starter h1 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+.starter p {
+  line-height: 1.6;
+  color: #444;
+}
+
+.starter .hint {
+  margin-top: 1.5rem;
+  padding: 0.9rem 1.1rem;
+  background: #f4f6f9;
+  border-radius: 8px;
+  color: #1a1a1a;
+}
+
+.starter code {
+  background: #eee;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
